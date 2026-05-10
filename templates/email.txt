@@ -1,0 +1,8 @@
+Subject: Reminder for {{name}}
+
+Hello {{name}},
+
+This is your automated reminder.
+
+Regards,
+Automation System
